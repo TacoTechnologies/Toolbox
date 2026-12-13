@@ -108,3 +108,9 @@
 - #63 (#42 Delete Empty Folders) verified: EditMode 363/364 twice, PlayMode 63/63 twice; mergeable, no local paths. No builders running; #46 waits on the owner.
 - Cleanup at the owner's request: removed 23 builder worktrees (long-path delete for the Unity Library folders) and 30 local branches already in master or on GitHub; kept plan-docs, open PR branches, master, foundation-plan, coreutils-walkthrough. Free space 7.6 GB -> 72.6 GB.
 - #57 merged (3209ad3) after the owner's check passed; closed #35. #55 was merged too; closed #32. Moved a stale .git/index.lock aside, switched the main folder to master and pulled (3209ad3, editor 0 errors). #58 to #63 merge cleanly.
+
+## 2026-12-12 (one package)
+- Owner decided to combine com.toolbox.core and com.toolbox.tools into one package, com.tacotechnologies.toolbox, keeping 1.0.0 and moving the v1.0.0 tag after merge. Builder did it on AjsAgent/one-package-tacotechnologies-toolbox; EditMode 755/756 (1 skipped) and PlayMode 237/237 twice, equal to the baseline. PR #140 opened.
+- Removed coreutils-COPY (49 tracked files) on the same branch; the local 82 MB copy is in _to_delete/coreutils-COPY.
+- Owner's check: the combined package looks right. The owner deleted the tests folder, unsure whether it was left on purpose; restored all 258 files from the branch and noted in Decisions.md that it stays. A leftover Packages/com.toolbox.tools holding only sqlite3.dll moved to _to_delete/leftover-com.toolbox.tools.
+- Renaming the tests package's display name to "Toolbox Test Suite (this repository only)" is blocked by the design-loop hold; "Continue from: AjsAgent/parity-36-replace-prefab" failed because that branch is gone from GitHub.
