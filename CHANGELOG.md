@@ -13,6 +13,7 @@ Each release has its own heading with its release date. Changes not yet released
 ## 1.0.0 (2026-12-12)
 
 - Toolbox is one package, `com.tacotechnologies.toolbox` (display name Toolbox), at 1.0.0. Nothing shipped under the earlier names `com.toolbox.core` and `com.toolbox.tools`, so 1.0.0 describes the single package: the old Core and Tools folders are now `Core/` and `Tools/` inside it, the tests package is `com.tacotechnologies.toolbox.tests`, and the README installs from one URL. Assembly names and namespaces are unchanged (#140).
+- The reference copy of CoreUtils in `coreutils-COPY/` is removed from the repository, now that every feature has been rebuilt; the original stays at https://github.com/fantabulous-tech/coreutils (#140).
 - Starts this changelog, filled in from master's history and the merged pull requests.
 
 ### 2026-12-12
