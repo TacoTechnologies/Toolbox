@@ -9,7 +9,7 @@ Each release has its own heading with its release date. Changes not yet released
 ### 2026-12-12
 
 - The repository moved from the HeadphoneTaco account to the TacoTechnologies organization: the README's install URLs (including the `#v1.0.0` ones) and wiki links now use `https://github.com/TacoTechnologies/Toolbox`. The old URLs still work, because GitHub redirects them (#139).
-- The tests package `com.tacotechnologies.toolbox.tests` stays in this repository on purpose and is never published; the decisions log now says so, after it was mistaken for a leftover of the old Tools package during the check (#140).
+- The tests package `com.tacotechnologies.toolbox.tests` stays in this repository on purpose and is never published; the decisions log now says so, after it was mistaken for a leftover of the old Tools package during the check. Its display name is now "Toolbox Test Suite (this repository only)", so it no longer reads like "Toolbox Tools" (#140).
 
 ## 1.0.0 (2026-12-12)
 

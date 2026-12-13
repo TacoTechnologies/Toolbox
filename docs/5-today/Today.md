@@ -114,3 +114,4 @@
 - Removed coreutils-COPY (49 tracked files) on the same branch; the local 82 MB copy is in _to_delete/coreutils-COPY.
 - Owner's check: the combined package looks right. The owner deleted the tests folder, unsure whether it was left on purpose; restored all 258 files from the branch and noted in Decisions.md that it stays. A leftover Packages/com.toolbox.tools holding only sqlite3.dll moved to _to_delete/leftover-com.toolbox.tools.
 - Renaming the tests package's display name to "Toolbox Test Suite (this repository only)" is blocked by the design-loop hold; "Continue from: AjsAgent/parity-36-replace-prefab" failed because that branch is gone from GitHub.
+- Owner typed "design loop off this folder"; the rename went through. The open editor reports the display name "Toolbox Test Suite (this repository only)".
