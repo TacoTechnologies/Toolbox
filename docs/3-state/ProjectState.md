@@ -8,8 +8,8 @@ Measured from GitHub's issue list and `master` at `82c5064f`.
 |---|---|---|
 | 1. Foundation | 6 of 6 | Done |
 | 2 to 5. Parity rounds 1 to 4 | 34 of 34 (GitHub milestones: 3, 16, 13, 2) | Done, checked on the ARM64 PC and the x64 VM (#88, closed 2026-12-07) |
-| 6. Follow-ups and final re-check | 11 of 12 | #64 to #74 closed (#65 closed 2026-12-12 by the owner's decision, without the clean-project re-run); the parent #12 open |
-| 7. Release 1.0 | list approved by the owner 2026-12-11, OpenUPM added | Install fix merged (#130, cd8f6e9b); #120 done (#131, 1f73a27c); #119 done (#132, 61d75920); #105 done (#133, 7b8b158f); #106 done (#134, b410c13e); #135 done (#136, f453cffd); release mechanics #137: pull request #138 merged (a96213b4), packages at 1.0.0; tag `v1.0.0` on a96213b4 and the GitHub release "Toolbox 1.0.0" published 2026-12-12 (an empty-project install from the tag: 0 error CS, 0 warning CS). Left: OpenUPM (item 5), the wiki pages #116, closing #12 |
+| 6. Follow-ups and final re-check | 12 of 12 | #64 to #74 closed (#65 closed 2026-12-12 by the owner's decision, without the clean-project re-run); the parent #12 closed 2026-12-12 by the owner (children #100 and #108 left open in After Release 1.0) |
+| 7. Release 1.0 | list approved by the owner 2026-12-11, OpenUPM added | Install fix merged (#130, cd8f6e9b); #120 done (#131, 1f73a27c); #119 done (#132, 61d75920); #105 done (#133, 7b8b158f); #106 done (#134, b410c13e); #135 done (#136, f453cffd); release mechanics #137: pull request #138 merged (a96213b4), packages at 1.0.0; tag `v1.0.0` on a96213b4 and the GitHub release "Toolbox 1.0.0" published 2026-12-12 (an empty-project install from the tag: 0 error CS, 0 warning CS). #137 and #12 closed. Left: OpenUPM (item 5) and the wiki pages #116 |
 
 **Every CoreUtils feature is rebuilt and merged.** What stands between master and a 1.0 release:
 

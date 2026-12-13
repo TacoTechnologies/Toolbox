@@ -93,7 +93,7 @@ owner approved this list on 2026-12-11 and added OpenUPM (Decisions.md, 2026-12-
    `openupm add` command and the scoped-registry lines for `manifest.json`. Submitting the packages
    to OpenUPM is the owner's step, because it is done under the owner's name; the README part is built
    here. How OpenUPM takes submissions today is checked on its site when this item starts, not assumed.
-6. The parity parent #12 closes.
+6. Done 2026-12-12: the parity parent #12 is closed (owner's request; #100 and #108 stay open in After Release 1.0).
 
 **Acceptance:** every item above closed with evidence, and a final install of the `v1.0.0` tag into an
 empty project compiles with 0 errors and 0 warnings, and so does an install of both packages from
