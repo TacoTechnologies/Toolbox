@@ -1,6 +1,6 @@
 {
   "name": "com.tacotechnologies.toolbox.tests",
-  "displayName": "Toolbox Test Suite (this repository only)",
+  "displayName": "Toolbox Test Suite",
   "version": "1.0.0",
   "unity": "6000.3",
   "description": "EditMode and PlayMode tests for the Toolbox package. Development only: it lives in the Toolbox repository and is never published.",

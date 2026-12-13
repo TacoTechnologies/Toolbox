@@ -66,4 +66,4 @@ The owner decided to combine `com.toolbox.core` and `com.toolbox.tools` into one
 - The Tools runtime assembly holds only `AssemblyInfo.cs`, so games lose nothing by having the editor code in the same package.
 - The name is `com.tacotechnologies.toolbox` because OpenUPM needs three name parts. Folders: `Core/` and `Tools/` inside the package; assembly names and namespaces are unchanged.
 - The version stays 1.0.0 and the `v1.0.0` tag moves to the new commit, because nothing shipped under the old names.
-- The tests package `com.tacotechnologies.toolbox.tests` stays in this repository on purpose; it is never published. Its display name is "Toolbox Test Suite (this repository only)", because "Toolbox Tests" read like the removed "Toolbox Tools" and the owner took it for a leftover during the check.
+- The tests package `com.tacotechnologies.toolbox.tests` stays in this repository on purpose; it is never published. Its display name is "Toolbox Test Suite", because "Toolbox Tests" read like the removed "Toolbox Tools" and the owner took it for a leftover during the check.
