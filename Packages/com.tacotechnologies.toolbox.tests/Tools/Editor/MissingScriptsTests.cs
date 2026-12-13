@@ -268,13 +268,13 @@ namespace Toolbox.Tools.Tests.Editor
             try
             {
                 MissingScriptReport report = new MissingScriptReport();
-                MissingScriptRoot root = new MissingScriptRoot(go, "Packages/com.toolbox.tools/Nope.prefab");
+                MissingScriptRoot root = new MissingScriptRoot(go, "Packages/com.tacotechnologies.toolbox/Nope.prefab");
                 report.Roots.Add(root);
 
                 int removed = MissingScriptRemover.RemoveFromPrefabs(report, out List<string> skipped);
 
                 Assert.AreEqual(0, removed);
-                CollectionAssert.AreEqual(new[] { "Packages/com.toolbox.tools/Nope.prefab" }, skipped);
+                CollectionAssert.AreEqual(new[] { "Packages/com.tacotechnologies.toolbox/Nope.prefab" }, skipped);
             }
             finally
             {

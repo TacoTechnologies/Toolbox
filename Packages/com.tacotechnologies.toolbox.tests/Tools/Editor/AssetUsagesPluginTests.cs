@@ -9,7 +9,7 @@ namespace Toolbox.Tools.Tests.Editor
 {
     public class AssetUsagesPluginTests
     {
-        private const string PluginFolder = "Packages/com.toolbox.tools/Editor/AssetUsages/Plugins/";
+        private const string PluginFolder = "Packages/com.tacotechnologies.toolbox/Tools/Editor/AssetUsages/Plugins/";
 
         private static PluginImporter Importer(string cpuFolder)
         {
