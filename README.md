@@ -27,14 +27,14 @@ Install **Toolbox Core first, then Toolbox Tools.** Toolbox Tools depends on Too
 3. Paste this URL and click **Install**:
 
    ```text
-   https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.core
+   https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core
    ```
 
 4. Wait for Unity to finish importing and compiling. Toolbox Core appears in the package list with a **git** label.
 5. Open the **+** menu again, choose **Install package from git URL**, paste this URL and click **Install**:
 
    ```text
-   https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.tools
+   https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools
    ```
 
 6. When Unity has compiled, the menu bar has a **Tools > Toolbox** menu.
@@ -48,8 +48,8 @@ Install **Toolbox Core first, then Toolbox Tools.** Toolbox Tools depends on Too
    ```json
    {
      "dependencies": {
-       "com.toolbox.core": "https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.core",
-       "com.toolbox.tools": "https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.tools",
+       "com.toolbox.core": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core",
+       "com.toolbox.tools": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools",
    ```
 
    Keep every line that was already there below them.
@@ -74,18 +74,18 @@ The URLs above follow the newest commit on `master`. Unity records the exact com
 In the Package Manager's **Install package from git URL** box, use these two URLs, one after the other:
 
 ```text
-https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.core#v1.0.0
+https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core#v1.0.0
 ```
 
 ```text
-https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.tools#v1.0.0
+https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools#v1.0.0
 ```
 
 In `manifest.json`, the two lines become:
 
 ```json
-"com.toolbox.core": "https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.core#v1.0.0",
-"com.toolbox.tools": "https://github.com/HeadphoneTaco/Toolbox.git?path=Packages/com.toolbox.tools#v1.0.0",
+"com.toolbox.core": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core#v1.0.0",
+"com.toolbox.tools": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools#v1.0.0",
 ```
 
 ### After installing: turn on the Input System
@@ -98,7 +98,7 @@ In the Package Manager, select **Toolbox Tools** and click **Remove**, then do t
 
 ## Toolbox Documentation
 
-The [wiki](https://github.com/HeadphoneTaco/Toolbox/wiki) describes every tool and system: [Editor Tools](https://github.com/HeadphoneTaco/Toolbox/wiki/Editor-Tools) and [Runtime Systems](https://github.com/HeadphoneTaco/Toolbox/wiki/Runtime-Systems). What changed and when is in [CHANGELOG.md](CHANGELOG.md).
+The [wiki](https://github.com/TacoTechnologies/Toolbox/wiki) describes every tool and system: [Editor Tools](https://github.com/TacoTechnologies/Toolbox/wiki/Editor-Tools) and [Runtime Systems](https://github.com/TacoTechnologies/Toolbox/wiki/Runtime-Systems). What changed and when is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Tests
 
