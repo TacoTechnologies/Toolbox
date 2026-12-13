@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "com.toolbox.core": {
-      "version": "file:com.toolbox.core",
+    "com.tacotechnologies.toolbox": {
+      "version": "file:com.tacotechnologies.toolbox",
       "depth": 0,
       "source": "embedded",
       "dependencies": {
@@ -9,22 +9,13 @@
         "com.unity.ugui": "2.0.0"
       }
     },
-    "com.toolbox.tests": {
-      "version": "file:com.toolbox.tests",
+    "com.tacotechnologies.toolbox.tests": {
+      "version": "file:com.tacotechnologies.toolbox.tests",
       "depth": 0,
       "source": "embedded",
       "dependencies": {
-        "com.toolbox.core": "1.0.0",
-        "com.toolbox.tools": "1.0.0",
+        "com.tacotechnologies.toolbox": "1.0.0",
         "com.unity.test-framework": "1.6.0"
-      }
-    },
-    "com.toolbox.tools": {
-      "version": "file:com.toolbox.tools",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {
-        "com.toolbox.core": "1.0.0"
       }
     },
     "com.unity.ai.inference": {
