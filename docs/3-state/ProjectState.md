@@ -9,17 +9,16 @@ Measured from GitHub's issue list and `master` at `82c5064f`.
 | 1. Foundation | 6 of 6 | Done |
 | 2 to 5. Parity rounds 1 to 4 | 34 of 34 (GitHub milestones: 3, 16, 13, 2) | Done, checked on the ARM64 PC and the x64 VM (#88, closed 2026-12-07) |
 | 6. Follow-ups and final re-check | 11 of 12 | #64 to #74 closed (#65 closed 2026-12-12 by the owner's decision, without the clean-project re-run); the parent #12 open |
-| 7. Release 1.0 | list approved by the owner 2026-12-11, OpenUPM added | Install fix merged (#130, cd8f6e9b); #120 done (#131, 1f73a27c); #119 done (#132, 61d75920); #105 done (#133, 7b8b158f); #106 done (#134, b410c13e); #135 done (#136, f453cffd); release mechanics #137: pull request #138 merged (a96213b4), packages at 1.0.0; the v1.0.0 tag and GitHub release wait for the owner's go-ahead |
+| 7. Release 1.0 | list approved by the owner 2026-12-11, OpenUPM added | Install fix merged (#130, cd8f6e9b); #120 done (#131, 1f73a27c); #119 done (#132, 61d75920); #105 done (#133, 7b8b158f); #106 done (#134, b410c13e); #135 done (#136, f453cffd); release mechanics #137: pull request #138 merged (a96213b4), packages at 1.0.0; tag `v1.0.0` on a96213b4 and the GitHub release "Toolbox 1.0.0" published 2026-12-12 (an empty-project install from the tag: 0 error CS, 0 warning CS). Left: OpenUPM (item 5), the wiki pages #116, closing #12 |
 
 **Every CoreUtils feature is rebuilt and merged.** What stands between master and a 1.0 release:
 
 - **Installing works since #130 (merged 2026-12-11 as cd8f6e9b).** Before it, master installed from
   its git URL into an empty Unity 6000.3.15f1 project failed with 147 compile errors, and the folder
   copy with 4,338. The tests now live in `Packages/com.toolbox.tests`, which is never published.
-- **Two open findings (2026-12-12):** #118 (rewritten check posted, waiting for the owner's check on master) and the wiki pages #116, which wait for the owner's read and push. Done: #105 (#133), #106 (#134), #117 (#128), #119 (#132), #120 (#131), #135 (#136).
+- **One open finding (2026-12-12):** the wiki pages #116, which wait for the owner's read and push. #118's check passed on a96213b4 and it is closed. Done: #105 (#133), #106 (#134), #117 (#128), #119 (#132), #120 (#131), #135 (#136).
 - **#65 closed 2026-12-12 by the owner:** the manual checks were run on every pull request for two weeks, so no separate full re-run. The clean-project shortcut table was not done.
-- **No release exists yet:** both packages are at version 0.1.0, there are no Git tags or GitHub
-  releases, and the whole changelog sits under Unreleased.
+- **Released 2026-12-12:** both packages at 1.0.0, tag `v1.0.0` on a96213b4, GitHub release "Toolbox 1.0.0" with the changelog's 1.0.0 section as its notes.
 - **Not on OpenUPM:** publishing there is part of 1.0 (owner, 2026-12-11), from the `v1.0.0` tag.
 
 The 2026-12-03 measurement below is kept for its history.
