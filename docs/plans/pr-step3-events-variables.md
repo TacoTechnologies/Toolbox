@@ -2,7 +2,7 @@ Refs #4 (part of #1)
 
 ## What this adds
 
-Game events and game variables in `com.toolbox.core`, rebuilt from CoreUtils:
+Game events and game variables in `com.tacotechnologies.toolbox`, rebuilt from CoreUtils:
 
 - **Events** are asset files (Create > Toolbox > Game Event): a plain event plus typed ones for bool, int, string, GameObject and Transform. Two prefabs that never reference each other can share one event asset; one raises it, the other hears it.
 - **Variables** are events that also hold a value (Create > Toolbox > Game Variable): bool, int, float, float range, string, GameObject, Transform and Camera. Setting `Value` to an equal value does nothing; floats compare approximately.

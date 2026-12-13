@@ -2,23 +2,18 @@
 
 A collection of tools and systems that streamline the use of Unity.
 
-Toolbox is a Unity 6 rebuild of [CoreUtils](https://github.com/fantabulous-tech/coreutils). It comes as two packages:
-
-| Package | Name | What it holds |
-|---|---|---|
-| Toolbox Core | `com.toolbox.core` | Runtime systems and components: game events and variables, asset buckets, singletons, waits, input, UI bindings, motion, state machine, saving, and their editor support. |
-| Toolbox Tools | `com.toolbox.tools` | Editor windows and commands under **Tools > Toolbox**: Asset Usages, Asset Dragnet, Asset Resaver, Object Bookmarks, Instant Screenshot, Replace Prefab Instance, scene editing commands and more. It needs Toolbox Core. |
+Toolbox is a Unity 6 rebuild of [CoreUtils](https://github.com/fantabulous-tech/coreutils). It comes as one package, `com.tacotechnologies.toolbox` (display name Toolbox). It holds the runtime systems and components (game events and variables, asset buckets, singletons, waits, input, UI bindings, motion, state machine, saving) and the editor windows and commands under **Tools > Toolbox**: Asset Usages, Asset Dragnet, Asset Resaver, Object Bookmarks, Instant Screenshot, Replace Prefab Instance, scene editing commands and more.
 
 ## Requirements
 
 - **Unity 6000.3 (Unity 6.3) or newer.** Toolbox is developed and tested on 6000.3.15f1, in the Windows x64 and Windows ARM64 editors.
-- **Git 2.14.0 or newer**, installed and on your `PATH`, for the first two install options below. Unity uses it to download the packages. Check with `git --version` in a terminal; if it is missing, get it from [git-scm.com](https://git-scm.com/downloads) and restart Unity and Unity Hub afterwards.
-- Toolbox Core brings in two Unity packages by itself: **Input System** (`com.unity.inputsystem`) and **Unity UI** (`com.unity.ugui`, which includes TextMesh Pro).
-- **Asset Usages** (in Toolbox Tools) stores its data with SQLite, and ships SQLite only for Windows x64 and Windows ARM64. It has not been tried in the macOS or Linux editors.
+- **Git 2.14.0 or newer**, installed and on your `PATH`, for the first two install options below. Unity uses it to download the package. Check with `git --version` in a terminal; if it is missing, get it from [git-scm.com](https://git-scm.com/downloads) and restart Unity and Unity Hub afterwards.
+- Toolbox brings in two Unity packages by itself: **Input System** (`com.unity.inputsystem`) and **Unity UI** (`com.unity.ugui`, which includes TextMesh Pro).
+- **Asset Usages** stores its data with SQLite, and ships SQLite only for Windows x64 and Windows ARM64. It has not been tried in the macOS or Linux editors.
 
 ## Installation
 
-Install **Toolbox Core first, then Toolbox Tools.** Toolbox Tools depends on Toolbox Core, and Unity can only find Toolbox Core if your project already lists it.
+Install the one package, `com.tacotechnologies.toolbox`, with any of the options below.
 
 ### Option 1: Package Manager window (needs Git)
 
@@ -27,41 +22,34 @@ Install **Toolbox Core first, then Toolbox Tools.** Toolbox Tools depends on Too
 3. Paste this URL and click **Install**:
 
    ```text
-   https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core
+   https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.tacotechnologies.toolbox
    ```
 
-4. Wait for Unity to finish importing and compiling. Toolbox Core appears in the package list with a **git** label.
-5. Open the **+** menu again, choose **Install package from git URL**, paste this URL and click **Install**:
-
-   ```text
-   https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools
-   ```
-
-6. When Unity has compiled, the menu bar has a **Tools > Toolbox** menu.
+4. Wait for Unity to finish importing and compiling. Toolbox appears in the package list with a **git** label.
+5. When Unity has compiled, the menu bar has a **Tools > Toolbox** menu.
 
 ### Option 2: Edit `manifest.json` (needs Git)
 
 1. Close Unity.
 2. Open `Packages/manifest.json` in your project folder (the folder that holds `Assets`, `Packages` and `ProjectSettings`) in a text editor.
-3. Add these two lines at the top of the `"dependencies"` list, so it starts like this:
+3. Add this line at the top of the `"dependencies"` list, so it starts like this:
 
    ```json
    {
      "dependencies": {
-       "com.toolbox.core": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core",
-       "com.toolbox.tools": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools",
+       "com.tacotechnologies.toolbox": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.tacotechnologies.toolbox",
    ```
 
-   Keep every line that was already there below them.
-4. Save the file and open the project in Unity. Unity downloads both packages, then the Input System and Unity UI, and compiles them.
+   Keep every line that was already there below it.
+4. Save the file and open the project in Unity. Unity downloads the package, then the Input System and Unity UI, and compiles them.
 
-### Option 3: Copy the package folders (no Git needed)
+### Option 3: Copy the package folder (no Git needed)
 
 1. Download this repository: on its GitHub page, click **Code > Download ZIP**, then unzip it.
-2. Copy the two folders `Packages/com.toolbox.core` and `Packages/com.toolbox.tools` from the unzipped folder into your own project's `Packages` folder.
-3. Open the project in Unity. Unity treats the copied folders as packages of your project and still installs the Input System and Unity UI for them.
+2. Copy the folder `Packages/com.tacotechnologies.toolbox` from the unzipped folder into your own project's `Packages` folder.
+3. Open the project in Unity. Unity treats the copied folder as a package of your project and still installs the Input System and Unity UI for it.
 
-Copied packages do not update themselves; to update, replace the two folders with newer copies.
+A copied package does not update themselves; to update, replace the folder with a newer copy.
 
 ### OpenUPM
 
@@ -69,23 +57,18 @@ Toolbox is not published on [OpenUPM](https://openupm.com) yet.
 
 ### Choosing a version
 
-The URLs above follow the newest commit on `master`. Unity records the exact commit in `Packages/packages-lock.json`, so your project keeps that version until you update it: select the package in the Package Manager and click **Update**, or install from the same URL again. Each release has a Git tag; the first is `v1.0.0`. To stay on a release, add `#` and the tag to the end of both URLs. Install Toolbox Core first, then Toolbox Tools, as in the options above.
+The URL above follows the newest commit on `master`. Unity records the exact commit in `Packages/packages-lock.json`, so your project keeps that version until you update it: select the package in the Package Manager and click **Update**, or install from the same URL again. Each release has a Git tag; the first is `v1.0.0`. To stay on a release, add `#` and the tag to the end of the URL.
 
-In the Package Manager's **Install package from git URL** box, use these two URLs, one after the other:
-
-```text
-https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core#v1.0.0
-```
+In the Package Manager's **Install package from git URL** box, use this URL:
 
 ```text
-https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools#v1.0.0
+https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.tacotechnologies.toolbox#v1.0.0
 ```
 
-In `manifest.json`, the two lines become:
+In `manifest.json`, the line becomes:
 
 ```json
-"com.toolbox.core": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.core#v1.0.0",
-"com.toolbox.tools": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.toolbox.tools#v1.0.0",
+"com.tacotechnologies.toolbox": "https://github.com/TacoTechnologies/Toolbox.git?path=Packages/com.tacotechnologies.toolbox#v1.0.0",
 ```
 
 ### After installing: turn on the Input System
@@ -94,7 +77,7 @@ Toolbox's input components read input through the Input System package. If the p
 
 ### Removing Toolbox
 
-In the Package Manager, select **Toolbox Tools** and click **Remove**, then do the same for **Toolbox Core**. With Option 3, delete the two copied folders instead.
+In the Package Manager, select **Toolbox** and click **Remove**. With Option 3, delete the copied folder instead.
 
 ## Toolbox Documentation
 
@@ -102,7 +85,7 @@ The [wiki](https://github.com/TacoTechnologies/Toolbox/wiki) describes every too
 
 ## Tests
 
-The EditMode and PlayMode tests live in `Packages/com.toolbox.tests` in this repository, not in the two packages, so installing Toolbox never brings them in. Open this repository as a Unity project and use **Window > General > Test Runner** to run them.
+The EditMode and PlayMode tests live in `Packages/com.tacotechnologies.toolbox.tests` in this repository, not in the package, so installing Toolbox never brings them in. Open this repository as a Unity project and use **Window > General > Test Runner** to run them.
 
 ## Credits
 

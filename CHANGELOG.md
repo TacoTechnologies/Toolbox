@@ -12,17 +12,18 @@ Each release has its own heading with its release date. Changes not yet released
 
 ## 1.0.0 (2026-12-12)
 
+- Toolbox is one package, `com.tacotechnologies.toolbox` (display name Toolbox), at 1.0.0. Nothing shipped under the earlier names `com.toolbox.core` and `com.toolbox.tools`, so 1.0.0 describes the single package: the old Core and Tools folders are now `Core/` and `Tools/` inside it, the tests package is `com.tacotechnologies.toolbox.tests`, and the README installs from one URL. Assembly names and namespaces are unchanged (pull request pending).
 - Starts this changelog, filled in from master's history and the merged pull requests.
 
 ### 2026-12-12
 
-- Version 1.0.0: both packages' package.json files at 1.0.0, Toolbox Tools now depends on Toolbox Core 1.0.0, and the README shows how to stay on the v1.0.0 release (#138, issue #137).
+- Version 1.0.0: the package.json at 1.0.0 and the README shows how to stay on the v1.0.0 release (#138, issue #137).
 - Asset Resaver no longer saves an open scene after Don't Save: when `.unity` is not skipped and an open scene in the resave list still has unsaved changes after Unity's save prompt (Unity returns true for both Save and Don't Save), that scene is skipped, left open and still unsaved, and the summary line counts it, for example `..., 0 scenes resaved, 1 scene skipped because its changes were not saved.` (`2 scenes skipped because their changes were not saved.` for two); open scenes without changes, scenes that are not open and Cancel behave as before (#136, issue #135).
 
 ### 2026-12-11
 
 - Replace Prefab Instance now gives each new instance the replaced object's icon (the one set with the Inspector's icon button), so the icon survives the replace; Undo brings back the original with its icon and Redo gives the instance the icon again. An object with no icon leaves the instance with the prefab's own icon, only the object's own icon is copied (not its children's), and Append Prefab Instance is unchanged (#128, issue #117).
-- The packages now install into an empty Unity 6000.3 project. Toolbox Core declares the two Unity packages it needs (`com.unity.inputsystem` 1.19.0 and `com.unity.ugui` 2.0.0); without them a git install stopped with 147 compile errors. The tests move out of both packages into `Packages/com.toolbox.tests`, a development-only package that is never published, so no install brings them in; copying the two package folders into a project without the Test Framework used to fail with 4,338 errors from them. The README gets requirements and step-by-step install instructions for the Package Manager window, `manifest.json` and a folder copy (#130, issue #129).
+- The packages now install into an empty Unity 6000.3 project. Toolbox declares the two Unity packages it needs (`com.unity.inputsystem` 1.19.0 and `com.unity.ugui` 2.0.0); without them a git install stopped with 147 compile errors. The tests move out of both packages into `Packages/com.tacotechnologies.toolbox.tests`, a development-only package that is never published, so no install brings them in; copying the two package folders into a project without the Test Framework used to fail with 4,338 errors from them. The README gets requirements and step-by-step install instructions for the Package Manager window, `manifest.json` and a folder copy (#130, issue #129).
 - An empty Folder row in an asset bucket's Inspector (Text Asset Bucket, Prefab Reference Bucket and the other buckets with a Folder list) now shows dimmer grey `(no folder)` text with the tooltip "Drag a folder from the Project window onto this field." instead of `<null>`; `BucketInspectorBuilder.FolderOf(null)` now returns an empty string, and a folder or asset directly in `Assets` now shows no location instead of the word `Assets`; deeper locations are unchanged (#131, issue #120).
 - Asset Resaver now resaves scene files properly when `.unity` is removed from Skipped extensions: each scene is opened, saved and closed again (unless it was already open), instead of being loaded as an ordinary asset, which logged `Do not use ReadObjectThreaded on scene objects!` and counted the scene as resaved without saving it. If an open scene has unsaved changes, Unity's save prompt appears once first; Cancel skips the scenes and the summary says so, and unsaved changes are never discarded. The open scenes and the active scene are the same afterwards, a read-only scene counts as not editable (skipped), Cancel stops between scenes, and the summary line gains a scene count (`..., 3 scenes resaved.`). With the default settings nothing changes (#132, issue #119).
 - The Instant High-Res Screenshot Window now reports saved paths with forward slashes only, for example `Saved Assets/ShotCheck/check_600x300.png` and `Took screenshot to: Assets/ShotCheck/check_600x300.png` (it showed a backslash before the file name), also for a folder outside the project and for numbered `_1`, `_2` names (#133, issue #105).
@@ -110,7 +111,7 @@ Each release has its own heading with its release date. Changes not yet released
 - Adds the batched asset change hub (#10, Foundation step 2).
 - Adds async wait helpers to replace Delay (#9, Foundation step 5).
 - Adds the settings page, AutoFill and the searchable dropdown (#8, Foundation step 4).
-- Adds the Core and Tools package skeletons, `com.toolbox.core` and `com.toolbox.tools` (#7, Foundation step 1).
+- Adds the Core and Tools package skeletons, then named `com.toolbox.core` and `com.toolbox.tools` (#7, Foundation step 1).
 
 ### 2026-11-26
 
