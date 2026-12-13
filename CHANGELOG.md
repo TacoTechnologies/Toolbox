@@ -6,7 +6,9 @@ Each release has its own heading with its release date. Changes not yet released
 
 ## Unreleased
 
-Nothing yet.
+### 2026-12-12
+
+- The repository moved from the HeadphoneTaco account to the TacoTechnologies organization: the README's install URLs (including the `#v1.0.0` ones) and wiki links now use `https://github.com/TacoTechnologies/Toolbox`. The old URLs still work, because GitHub redirects them (#PR).
 
 ## 1.0.0 (2026-12-12)
 
