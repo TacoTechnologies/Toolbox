@@ -6,13 +6,10 @@ Each release has its own heading with its release date. Changes not yet released
 
 ## Unreleased
 
-### 2026-12-12
+## 1.0.0 (2026-12-12)
 
 - The repository moved from the HeadphoneTaco account to the TacoTechnologies organization: the README's install URLs (including the `#v1.0.0` ones) and wiki links now use `https://github.com/TacoTechnologies/Toolbox`. The old URLs still work, because GitHub redirects them (#139).
 - The tests package `com.tacotechnologies.toolbox.tests` stays in this repository on purpose and is never published; the decisions log now says so, after it was mistaken for a leftover of the old Tools package during the check. Its display name is now "Toolbox Test Suite", so it no longer reads like "Toolbox Tools" (#140).
-
-## 1.0.0 (2026-12-12)
-
 - Toolbox is one package, `com.tacotechnologies.toolbox` (display name Toolbox), at 1.0.0. Nothing shipped under the earlier names `com.toolbox.core` and `com.toolbox.tools`, so 1.0.0 describes the single package: the old Core and Tools folders are now `Core/` and `Tools/` inside it, the tests package is `com.tacotechnologies.toolbox.tests`, and the README installs from one URL. Assembly names and namespaces are unchanged (#140).
 - The reference copy of CoreUtils in `coreutils-COPY/` is removed from the repository, now that every feature has been rebuilt; the original stays at https://github.com/fantabulous-tech/coreutils (#140).
 - Starts this changelog, filled in from master's history and the merged pull requests.
