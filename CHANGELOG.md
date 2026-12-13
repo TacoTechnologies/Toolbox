@@ -12,7 +12,7 @@ Each release has its own heading with its release date. Changes not yet released
 
 ## 1.0.0 (2026-12-12)
 
-- Toolbox is one package, `com.tacotechnologies.toolbox` (display name Toolbox), at 1.0.0. Nothing shipped under the earlier names `com.toolbox.core` and `com.toolbox.tools`, so 1.0.0 describes the single package: the old Core and Tools folders are now `Core/` and `Tools/` inside it, the tests package is `com.tacotechnologies.toolbox.tests`, and the README installs from one URL. Assembly names and namespaces are unchanged (pull request pending).
+- Toolbox is one package, `com.tacotechnologies.toolbox` (display name Toolbox), at 1.0.0. Nothing shipped under the earlier names `com.toolbox.core` and `com.toolbox.tools`, so 1.0.0 describes the single package: the old Core and Tools folders are now `Core/` and `Tools/` inside it, the tests package is `com.tacotechnologies.toolbox.tests`, and the README installs from one URL. Assembly names and namespaces are unchanged (#140).
 - Starts this changelog, filled in from master's history and the merged pull requests.
 
 ### 2026-12-12
