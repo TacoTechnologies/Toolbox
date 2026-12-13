@@ -2,6 +2,8 @@
 
 ## Update, 2026-12-11: how close Release 1.0 is
 
+**2026-12-12:** the repository moved to the TacoTechnologies organization (`https://github.com/TacoTechnologies/Toolbox`); old HeadphoneTaco URLs redirect. README links follow in pull request #139.
+
 Measured from GitHub's issue list and `master` at `82c5064f`.
 
 | Milestone | Closed | Status |
