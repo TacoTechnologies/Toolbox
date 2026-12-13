@@ -51,7 +51,7 @@
 !**/[Pp]ackages/build/
 !/Packages/manifest.json
 !/Packages/packages-lock.json
-!/Packages/com.toolbox.*/
+!/Packages/com.tacotechnologies.toolbox*/
 
 # .NET build artifacts
 artifacts/
@@ -161,7 +161,7 @@ x86/
 !**/[Pp]ackages/build/
 !/Packages/manifest.json
 !/Packages/packages-lock.json
-!/Packages/com.toolbox.*/
+!/Packages/com.tacotechnologies.toolbox*/
 *.nuget.props
 *.nuget.targets
 

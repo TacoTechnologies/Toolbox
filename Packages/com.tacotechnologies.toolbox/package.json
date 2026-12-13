@@ -1,0 +1,12 @@
+{
+  "name": "com.tacotechnologies.toolbox",
+  "displayName": "Toolbox",
+  "version": "1.0.0",
+  "unity": "6000.3",
+  "license": "MIT",
+  "description": "Editor tools and runtime helpers for Unity 6, rebuilt from CoreUtils: inspector attributes, Singleton, animator helpers, searchable popup, and editor windows under Tools > Toolbox such as Asset Usages, Asset Dragnet, Asset Resaver, Object Bookmarks and Instant Screenshot.",
+  "dependencies": {
+    "com.unity.inputsystem": "1.19.0",
+    "com.unity.ugui": "2.0.0"
+  }
+}

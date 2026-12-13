@@ -6,7 +6,7 @@ Dated record of design decisions for the Toolbox project. The first two entries 
 
 The owner wrote "Build plan approved: Foundation" after approving `docs/plans/foundation-plan.html` with every suggestion. No separate design page was approved first; the plan page served as the design. Issues: parent #1, steps #2 to #6.
 
-- Two packages: `com.toolbox.core` (games can use it alone) and `com.toolbox.tools` (depends on Core), namespaces `Toolbox.Core` and `Toolbox.Tools`, Unity 6000.3 only.
+- Two packages: `com.toolbox.core` (games can use it alone) and `com.toolbox.tools` (depends on Core), namespaces `Toolbox.Core` and `Toolbox.Tools`, Unity 6000.3 only. Reversed on 2026-12-12: see "One package" at the end of this file.
 - Core holds four rebuilt CoreUtils ideas: the asset change hub, events and variables, shared editor helpers, and async timers.
 - Editor UI uses UI Toolkit. Code follows the house C# and Unity standards (`_camelCase` private fields, braces on their own line), so ported CoreUtils code is restyled.
 - A: the asset change hub has one batched event; the unbatched `AssetsChanged` event and five unused single-purpose events are dropped.
@@ -57,3 +57,13 @@ The owner asked to commit the docs/5-today notes (Today.md and the handoff notes
 ## 2026-11-27: Decisions log goes into git
 
 The owner asked to commit docs/6-decisions/ as well. Nothing from the house-rules docs is kept local any more.
+
+## 2026-12-12: One package, `com.tacotechnologies.toolbox`
+
+The owner decided to combine `com.toolbox.core` and `com.toolbox.tools` into one package, which reverses the "Two packages" line of the 2026-11-27 Foundation entry. Reasons:
+
+- Two packages and an install order confuse people new to Unity.
+- The Tools runtime assembly holds only `AssemblyInfo.cs`, so games lose nothing by having the editor code in the same package.
+- The name is `com.tacotechnologies.toolbox` because OpenUPM needs three name parts. Folders: `Core/` and `Tools/` inside the package; assembly names and namespaces are unchanged.
+- The version stays 1.0.0 and the `v1.0.0` tag moves to the new commit, because nothing shipped under the old names.
+- The tests package `com.tacotechnologies.toolbox.tests` stays in this repository on purpose; it is never published. Its display name is "Toolbox Test Suite", because "Toolbox Tests" read like the removed "Toolbox Tools" and the owner took it for a leftover during the check.
